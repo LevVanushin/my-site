@@ -98,9 +98,9 @@ useReveal()
 const stack = ['JavaScript', 'Vue.js', 'HTML', 'CSS / Sass', 'Node.js', 'Git', 'Figma']
 
 const stats = [
-  { num: '2+',  label: 'Years Experience' },
-  { num: '15+', label: 'Projects Done' },
-  { num: '10+', label: 'Technologies' },
+  { num: '3+',  label: 'Years Experience' },
+  { num: '3', label: 'Projects Done' },
+  // { num: '10+', label: 'Technologies' },
   { num: '∞',   label: 'Cups of Coffee' },
 ]
 
