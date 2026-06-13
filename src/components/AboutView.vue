@@ -207,7 +207,6 @@ const submitForm = async () => {
   sending.value = true;
   console.log(13)
   const {error} = await supabase.from('requests').insert([{created_at: new Date().toISOString(), data: JSON.stringify(form)}])
-  await new Promise(r => setTimeout(r, 1200))
   sending.value = false
   submitted.value = true
   Object.assign(form, { name: '', email: '', service: '', message: '' })
