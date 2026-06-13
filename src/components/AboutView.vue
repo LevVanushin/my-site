@@ -152,10 +152,21 @@
 <script setup>
 import { ref, reactive } from 'vue';
 import { useReveal } from '../useReveal.js';
+import { supabase } from '../lib/supabase.js';
+
 useReveal()
 
 const skills = [
   { name: 'JavaScript', icon: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 17c0 1.1.9 2 2 2s2-.9 2-2V11"/><path d="M15 11v4a2 2 0 0 0 4 0"/></svg>` },
+  { name: 'Supabase', icon: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill='none' stroke-width="1.5" width="16" height="16">
+  <!-- Левая часть (светло-зеленая) -->
+  <path d="M20,2 L20,20 L6,20 C3,20 1,18 3,15 L17,3 C18,2 20,2 20,2 Z" fill="currentColor"/>
+  
+  <!-- Правая часть (с легким затемнением/градиентом объема) -->
+  <path d="M20,38 L20,20 L34,20 C37,20 39,22 37,25 L23,37 C22,38 20,38 20,38 Z" fill="currentColor"/>
+  
+  <!-- Стыковочный квадрат по центру -->
+</svg>` },
   { name: 'HTML5',      icon: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 3l1.5 17L12 22l6.5-2L20 3H4z"/></svg>` },
   { name: 'CSS3 / Sass',icon: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>` },
   { name: 'Vue.js',     icon: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 19h4l6-10 6 10h4L12 2z"/></svg>` },
@@ -193,7 +204,9 @@ const validate = () => {
 
 const submitForm = async () => {
   if (!validate()) return
-  sending.value = true
+  sending.value = true;
+  console.log(13)
+  const {error} = await supabase.from('requests').insert([{created_at: new Date().toISOString(), data: JSON.stringify(form)}])
   await new Promise(r => setTimeout(r, 1200))
   sending.value = false
   submitted.value = true

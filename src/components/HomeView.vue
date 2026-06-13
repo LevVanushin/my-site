@@ -100,15 +100,16 @@ const stack = ['JavaScript', 'Vue.js', 'HTML', 'CSS / Sass', 'Node.js', 'Git', '
 const stats = [
   { num: '3+',  label: 'Years Experience' },
   { num: '3', label: 'Projects Done' },
-  // { num: '10+', label: 'Technologies' },
+  { num: '5 kyu', label: 'Codewars level' },
   { num: '∞',   label: 'Cups of Coffee' },
+
 ]
 
 const quickCards = [
   {
     title: 'About Me',
     desc:  'Learn my story, values, and what drives me as a developer.',
-    to:    '/about',
+    to:    '/about',  
     icon:  `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>`,
   },
   {

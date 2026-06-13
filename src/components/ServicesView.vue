@@ -64,19 +64,19 @@ const services = [
     title: 'Web Application',
     desc: 'Full-featured, adaptive web apps with logic, animations, and a clean UX. Built mobile-first with semantic HTML.',
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>`,
-    features: ['Responsive layout', 'Interactive UI', 'Form validation', 'Local data storage'],
+    features: ['Responsive layout', 'Multi-Page web-site', 'Form validation', 'Local data storage', "DataBase"],
   },
   {
     title: 'Telegram Bot',
     desc: 'Automated bots for business, reminders, data collection, and more — built with Node.js + Telegraf.',
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>`,
-    features: ['Command handling', 'User sessions', 'API integrations', 'Scheduled messages'],
+    features: ['Command handling', 'Mini-Apps', 'User sessions', 'API integrations', 'Scheduled messages'],
   },
   {
     title: 'Landing Page',
     desc: 'High-converting, visually striking landing pages with smooth scroll, parallax, and CTA optimization.',
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
-    features: ['Pixel-perfect design', 'Cross-browser', 'SEO basics', 'Fast loading'],
+    features: ['Pixel-perfect design', 'Cross-browser', 'SEO basics', "Adaptive layout", 'Fast loading'],
   },
   {
     title: 'HTTP API Integration',

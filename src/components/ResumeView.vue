@@ -85,7 +85,7 @@
 
         <!-- Right column: Skills & Languages -->
         <div class="resume-col">
-          <div class="resume-block reveal">
+          <!-- <div class="resume-block reveal">
             <h2 class="block-title">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <polyline points="16 18 22 12 16 6"/>
@@ -104,7 +104,7 @@
                 </div>
               </div>
             </div>
-          </div>
+          </div> -->
 
           <div class="resume-block reveal reveal-delay-2">
             <h2 class="block-title">
@@ -163,34 +163,46 @@ useReveal()
 const experience = [
   {
     period: '2023 — Present',
-    type: 'Freelance',
+    type: 'Projects',
     title: 'Front-End Developer',
     company: 'Self-employed',
-    desc: 'Designing and building adaptive web applications and Telegram bots for clients across various industries.',
-    tags: ['JavaScript', 'Vue.js', 'Node.js', 'Telegraf'],
+    desc: 'Can write a website or application with a front-end and back-end section with a database and other.',
+    tags: ['HTML', 'CSS','JavaScript','Vue.js','Node.js', 'Sass / Scss', 'Canvas',  "Git", "Telegraf", 'Work with LLM', 'DataBase'],
   },
   {
-    period: '2022 — 2023',
-    type: 'Project',
-    title: 'Junior Front-End Developer',
-    company: 'Personal Projects',
-    desc: 'Developed a portfolio of web apps, landing pages, and bot integrations to build practical experience.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'Git'],
+    period: '2024',
+    type: 'Stydying',
+    title: 'Front-End Developer',
+    desc: 'I started learning Front-End development and a little bit Back-End.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Sass', 'Scss', 'Telegraf', 'Bootstrap', 'Canvas', "Git"],
+  },
+  {
+    period: '2023',
+    type: 'Stydying',
+    title: 'Beginner Front-End Developer',
+    desc: 'I started learning Front-End development and a little bit Back-End.',
+    tags: ['HTML', 'CSS', 'JavaScript', "Git"],
   },
 ]
 
 const education = [
   {
-    period: '2021 — 2025',
-    degree: 'Bachelor of Computer Science',
-    school: 'State University',
-    desc: 'Focus on software engineering, web technologies, and system design.',
+    period: 'April 2025 - November 2025',
+    degree: 'Front-End Advanced Course',
+    school: 'Innopolis',
+    desc: 'Reinforced my knowledge of Html, CSS, Sass, JS, Vue.js, REST requests etc.',
+  },
+  {
+    period: '2024',
+    degree: 'Front-End',
+    school: 'Self-Study',
+    desc: 'Learned about SASS and SCSS, how to use Git. Also tried canvas and bootstrap. Started solving tasks in CodeWars',
   },
   {
     period: '2023',
-    degree: 'JavaScript Advanced Course',
-    school: 'Online Platform',
-    desc: 'Deep-dive into async JS, closures, prototypes, and modern ES2022+ features.',
+    degree: 'Start learn Front-End',
+    school: 'Self-Study',
+    desc: 'Learned about HTML, CSS, and JS. Learned how to create layouts.',
   },
 ]
 
